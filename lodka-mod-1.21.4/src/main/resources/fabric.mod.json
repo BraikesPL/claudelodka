@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "lodka",
+  "version": "1.0.0",
+  "name": "Lodka",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.lodka.Lodka"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
